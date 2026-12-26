@@ -8,8 +8,8 @@ use RuntimeException;
 
 class AttachmentUploader
 {
-    private const int MAX_BYTES = 2_097_152;
-    private const array ALLOWED_MIME = [
+    private const MAX_BYTES = 2_097_152;
+    private const ALLOWED_MIME = [
         'image/jpeg',
         'image/png',
         'application/pdf',
